@@ -1,0 +1,19 @@
+version: '3.8'
+
+name: konyvtar-project
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: konyvtar-db
+    environment:
+      POSTGRES_DB: konyvtar_db
+      POSTGRES_USER: konyvtar
+      POSTGRES_PASSWORD: konyvtar123
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
