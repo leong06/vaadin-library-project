@@ -14,6 +14,5 @@ public interface CategoryMapper {
 
     List<CategoryDTO> toDTOList(List<Category> categories);
 
-    @Mapping(target = "id", ignore = true)
     Category toEntity(CategoryDTO categoryDTO);
 }

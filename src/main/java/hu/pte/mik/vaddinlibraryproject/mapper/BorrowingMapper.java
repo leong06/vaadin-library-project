@@ -14,9 +14,4 @@ public interface BorrowingMapper {
     BorrowingDTO toDTO(Borrowing borrowing);
 
     List<BorrowingDTO> toDTOList(List<Borrowing> borrowings);
-
-    @Mapping(target = "id", ignore = true)
-    @Mapping(target = "book", ignore = true)
-    @Mapping(target = "member", ignore = true)
-    Borrowing toEntity(BorrowingDTO borrowingDTO);
 }

@@ -14,9 +14,4 @@ public interface BookMapper {
     BookDTO toDTO(Book book);
 
     List<BookDTO> toDTOList(List<Book> books);
-
-    @Mapping(target = "id", ignore = true)
-    @Mapping(target = "category", ignore = true)
-    @Mapping(target = "authors", ignore = true)
-    Book toEntity(BookDTO bookDTO);
 }

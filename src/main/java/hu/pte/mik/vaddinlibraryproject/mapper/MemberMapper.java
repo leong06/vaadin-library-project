@@ -14,6 +14,5 @@ public interface MemberMapper {
 
     List<MemberDTO> toDTOList(List<Member> members);
 
-    @Mapping(target = "id", ignore = true)
     Member toEntity(MemberDTO memberDTO);
 }

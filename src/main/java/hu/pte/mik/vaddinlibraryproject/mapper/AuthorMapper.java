@@ -15,6 +15,5 @@ public interface AuthorMapper {
 
     List<AuthorDTO> toDTOList(List<Author> authors);
 
-    @Mapping(target = "id", ignore = true)
     Author toEntity(AuthorDTO authorDTO);
 }
